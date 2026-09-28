@@ -1,0 +1,44 @@
+# Personal content (gitignore all actual knowledge base entries)
+knowledge/
+sources/
+me/
+skills/README.md
+skills/*-post-generator.md
+
+# Keep only:
+# - templates/ (for reference)
+# - skills/README.md (structure)
+# - CLAUDE.md (operating manual)
+# - README.md (overview)
+# - index.md (structure)
+
+# IDE and editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+
+# Environment and local config
+.env
+.env.local
+*.local.json
+
+# Node/Python development
+node_modules/
+venv/
+__pycache__/
+*.pyc
+.Python
+
+# Temporary and build files
+*.tmp
+.cache/
+dist/
+build/
+
+# OS files
+Thumbs.db
