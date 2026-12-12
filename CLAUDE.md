@@ -44,3 +44,4 @@ skills/                  Content-generation workflows (blog, Reddit, LinkedIn) t
 
 - When `index.md` passes ~300 lines, split into per-domain `knowledge/<domain>/_index.md` files and keep `index.md` as a domain directory.
 - If Rohan corrects something, fix the note and record the correction; don't leave stale claims.
+- Claude is in charge of maintaining this knowledge base (since 2026-12-12): keep `index.md`, links, frontmatter and tags accurate, and flag stale or duplicate notes. Ask before deleting anything, committing or pushing.

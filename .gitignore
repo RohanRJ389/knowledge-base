@@ -2,6 +2,8 @@
 knowledge/
 sources/
 me/
+index.md
+drafts/
 skills/README.md
 skills/*-post-generator.md
 
@@ -10,7 +12,6 @@ skills/*-post-generator.md
 # - skills/README.md (structure)
 # - CLAUDE.md (operating manual)
 # - README.md (overview)
-# - index.md (structure)
 
 # IDE and editor files
 .DS_Store
@@ -42,3 +43,6 @@ build/
 
 # OS files
 Thumbs.db
+
+# Obsidian settings and window state
+.obsidian/
