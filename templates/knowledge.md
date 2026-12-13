@@ -1,8 +1,9 @@
 ---
 title:
+type: knowledge
 domain:
 tags: []
-sources: []        # relative paths to files in sources/
+sources: []        # relative paths, e.g. ../../sources/videos/<file>.md
 created:           # YYYY-MM-DD
 updated:           # YYYY-MM-DD
 ---

@@ -1,6 +1,7 @@
 ---
 title:
-type: video | article | paper | book | podcast | conversation | other
+type: source
+format: video | article | paper | book | podcast | conversation | other
 url:
 author:            # channel / author / publication
 published:         # YYYY-MM-DD if known

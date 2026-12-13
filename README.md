@@ -7,7 +7,8 @@ A personal knowledge base: everything I learn from videos, articles, papers, boo
 - `index.md`: master map of everything stored
 - `sources/`: one file per source (videos, articles, papers, books, podcasts, other), with metadata and a summary
 - `knowledge/`: what I've learned, organized by domain (ai, wildlife, art, ...), with each note linked to its sources
-- `me/`: my profile, tastes (anime, movies, ...) and opinions
+- `me/`: my profile, then one folder per topic (movies, books, ...) with tastes, logs and lists
+- `decisions/`: purchases and choices, with requirements, shortlist and status
 - `templates/`: templates for source, knowledge and taste files
 - `skills/`: content-generation workflows (blog, Reddit, LinkedIn)
 

@@ -1,6 +1,7 @@
 ---
 title: <Category> taste     # e.g. Anime taste
-category:                   # anime | movies | music | books | art | ...
+type: taste
+domain:                     # anime | movies | music | books | art | ... (folder me/<domain>/)
 tags: []
 updated:                    # YYYY-MM-DD
 ---
